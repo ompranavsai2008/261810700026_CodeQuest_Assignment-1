@@ -1,0 +1,63 @@
+body{
+    font-family:Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+    
+}
+#main {
+    width: 80%;
+    margin: 20px auto;
+}
+h1{
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin:0;
+    
+}
+h2{
+    text-align: center;
+    text-decoration: underline;
+    color: rgb(30,64,175);
+}
+h3{
+    columns: hsl(215,70%,35%);
+    margin-top: 0;
+}
+
+.event-card{
+    border: 2px solid #cbd561;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    background-color: #f8fafc;
+}
+.contact-list{
+    list-style-type: none;
+    padding-left: 0;
+
+}
+button {
+    padding: auto;
+    border-radius: 6px;
+    border: none;
+    background-color: #1e40af;
+    color:#ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    background-color: #f1f5f9;
+}
+
